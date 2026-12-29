@@ -3,7 +3,7 @@
 A pomodoro timer and habit tracker, with prayer times and a report of your week. This page has only the app files.
 There is also a version for [Windows](https://github.com/nickaqmal02/KaizeNotch).
 
-**This is a beta.** It has been tested in Android's emulator, not yet on many real phones.
+**This is a beta.** It has been tested in Android's emulator, not yet on a real phone.
 
 ## Install it
 
